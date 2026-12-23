@@ -62,7 +62,7 @@ public class ChunkLoaderHandler extends SavedData implements IChunkLoaderHandler
     );
 
     private static final SavedDataType<ChunkLoaderHandler> TYPE = new SavedDataType<>(
-            MOD_ID,
+            Identifier.fromNamespaceAndPath(MOD_ID, "chunk_loaders"),
             ctx -> new ChunkLoaderHandler(ctx.getServer()),
             ctx -> CompoundTag.CODEC.flatXmap(tag -> {
                 var server = ctx.getServer();

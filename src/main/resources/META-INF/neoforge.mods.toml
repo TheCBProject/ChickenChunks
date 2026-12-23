@@ -21,7 +21,7 @@ license="The MIT License (MIT)"
 [[dependencies.chickenchunks]]
     modId="minecraft"
     type="required"
-    versionRange="[1.21.11]"
+    versionRange="[26.1.2]"
     ordering="NONE"
     side="BOTH"
 [[dependencies.chickenchunks]]
