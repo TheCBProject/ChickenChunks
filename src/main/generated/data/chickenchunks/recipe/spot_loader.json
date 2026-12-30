@@ -1,6 +1,5 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
   "key": {
     "C": "chickenchunks:chunk_loader",
     "P": "#c:ender_pearls"

@@ -73,12 +73,10 @@ public class GuiChunkLoader extends Screen {
 
     @Override
     public void tick() {
-        assert minecraft != null;
         assert minecraft.level != null;
 
         if (minecraft.level.getBlockEntity(tile.getBlockPos()) != tile) { //tile changed
-            minecraft.screen = null;
-            minecraft.mouseHandler.grabMouse();
+            onClose();
         }
         updateNames();
         super.tick();

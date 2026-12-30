@@ -88,8 +88,8 @@ public class DataGenerators {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             tag(net.minecraft.tags.BlockTags.MINEABLE_WITH_PICKAXE)
-                    .add(CHUNK_LOADER_BLOCK.get())
-                    .add(SPOT_LOADER_BLOCK.get());
+                    .add(CHUNK_LOADER_BLOCK.getKey())
+                    .add(SPOT_LOADER_BLOCK.getKey());
         }
     }
 
